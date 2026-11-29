@@ -686,7 +686,7 @@ __metadata:
     "@elchininet/isometric": "npm:^4.0.0"
     "@types/feather-icons": "npm:^4"
     "@types/node": "npm:^22.15.0"
-    "@westlane/pino-blanc": "portal:./pino-blanc"
+    "@westlane/pino-blanc": "npm:^0.1.7"
     feather-icons: "npm:^4.29.2"
     happy-dom: "npm:^20.0.10"
     loro.js: "npm:^0.4.0"
@@ -701,9 +701,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@westlane/pino-blanc@portal:./pino-blanc::locator=%40westlane%2Fisocanvas%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@westlane/pino-blanc@portal:./pino-blanc::locator=%40westlane%2Fisocanvas%40workspace%3A."
+"@westlane/pino-blanc@npm:^0.1.7":
+  version: 0.1.7
+  resolution: "@westlane/pino-blanc@npm:0.1.7::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40westlane%2Fpino-blanc%2F0.1.7%2Fb4ea1161bd4d6561826d285741368ae13503c9da"
   dependencies:
     js-yaml: "npm:^5.4.3"
     pino: "npm:^9.14.0"
@@ -711,15 +711,9 @@ __metadata:
     react: ">=18"
     svelte: ">=4"
     vue: ">=3.3"
-  peerDependenciesMeta:
-    react:
-      optional: true
-    svelte:
-      optional: true
-    vue:
-      optional: true
+  checksum: 10c0/24daa5c5295fcd919f1999aba986041ebabd404637cf203d28354cc22c4b7b77b2a49fdcbc08f637af72fa22bfea32bd989dc3e83e4598c124ef244ad28f69dc
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "abbrev@npm:^5.0.0":
   version: 5.0.0
